@@ -1,19 +1,20 @@
-# Project 02 - Ignite
+# Lab 10 and Project 02 "Ignite StarterKit"
 
 Procedural "Ignite" effect made with Geometry Nodes in Blender.
 (Replace this line with a sentence about *your* effect. The examiner has
 to should not have to read "procedural ignite effect" more times than they had hot dinners.)
 
 ## Requirements
-- Blender (version used: ____ )
+- Blender
 - ffmpeg
 - make
+- imagination
 
 # Concept (Project 02 Phase 1)
 
 - Route: A (rework Project 01) / B (new video)
 - Ignite concept (one paragraph):
-- Storyboard: add 4-6 panels (images or photos of sketches) to this folder
+- Storyboard: add 4 to 6 panels (images or photos of sketches) to this folder
 
 ## Practical 10 steps
 Each script clears the scene before it builds, so run it in a new file, not in your Project 01 file, unless you fancy starting Project 01 again.
