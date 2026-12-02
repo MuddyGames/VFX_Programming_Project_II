@@ -1,0 +1,6 @@
+# Frames are huge and make frames can always make them again - leave them out
+render/
+# Blender's backup files: a lifesaver at 3am, clutter on GitHub
+*.blend1
+# Python's own leftovers
+__pycache__/
